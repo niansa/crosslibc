@@ -34,7 +34,7 @@ endif()
 
 if(CLIBC_NO_FLOAT)
     target_compile_definitions(crosslibc PUBLIC CLIBC_NO_FLOAT)
-else()
+endif()
 
 if(CLIBC_NO_FLOAT OR CLIBC_NO_DOUBLE)
     target_compile_definitions(crosslibc PUBLIC CLIBC_NO_DOUBLE)
